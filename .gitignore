@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/online_store.db
+feature_repo/.feast/
+*.log
+.DS_Store
